@@ -1,0 +1,59 @@
+================================================================================
+                    ACME CORPORATION - COMPANY FAQ DOCUMENT
+================================================================================
+
+1. GENERAL WORK POLICIES & HOURS
+--------------------------------------------------------------------------------
+Q: What are the standard working hours at Acme Corp?
+A: Standard working hours are from 9:00 AM to 5:00 PM EST, Monday through Friday. 
+   Core working hours where all team members must be reachable are 10:00 AM to 3:00 PM EST.
+
+Q: What is Acme Corp's remote work policy?
+A: Acme Corp operates on a hybrid work model. Employees are allowed to work remotely 
+   up to 3 days per week with manager approval. Fully remote arrangements require 
+   VP-level approval and a signed Remote Work Agreement.
+
+2. LEAVE & VACATION POLICIES
+--------------------------------------------------------------------------------
+Q: How many paid leave (PTO) days do employees receive per year?
+A: Full-time employees receive 20 days of Paid Time Off (PTO) per calendar year, 
+   accrued at a rate of 1.66 days per month. In addition, employees get 10 paid 
+   company holidays per year.
+
+Q: What is the process for requesting sick leave?
+A: Sick leave should be logged in the HR portal (Workday) as early as possible on 
+   the day of absence. For absences exceeding 3 consecutive business days, a 
+   medical certificate signed by a licensed physician is required upon return.
+
+3. HARDWARE, IT & EQUIPMENT
+--------------------------------------------------------------------------------
+Q: How do I request new hardware or replacement IT equipment?
+A: Submit an IT support ticket through the ServiceDesk portal at http://servicedesk.acme.local 
+   or email helpdesk@acme.corp. Laptop upgrades are eligible every 3 years.
+
+Q: What is the home office stipend policy?
+A: All new hires receive a one-time $500 stipend to set up their home office equipment 
+   (monitors, ergonomic chairs, keyboards). Expenses must be submitted via Concur within 
+   30 days of hire.
+
+4. HEALTH INSURANCE & BENEFITS
+--------------------------------------------------------------------------------
+Q: What health insurance plans does Acme Corp offer?
+A: Acme Corp offers three health insurance plans through BlueCross BlueShield:
+   1. Premium PPO Plan (100% company-covered for individual employees)
+   2. High Deductible Health Plan (HDHP) with HSA contribution
+   3. Standard HMO Plan
+   Open enrollment occurs annually every November.
+
+Q: Does Acme Corp offer tuition reimbursement or learning stipends?
+A: Yes! Acme Corp provides an annual Professional Development Stipend of up to $1,500 
+   per employee per calendar year for courses, certifications, and conferences related 
+   to your role. Approval from your direct manager is required before course registration.
+
+5. EXPENSES & REIMBURSEMENTS
+--------------------------------------------------------------------------------
+Q: How do I submit business expense reports?
+A: Business expenses (travel, client meals, software subscriptions) must be submitted 
+   through SAP Concur with itemized receipts attached. Expense reports must be 
+   submitted within 30 days of incurring the expense and are typically reimbursed 
+   within 5-7 business days after manager approval.

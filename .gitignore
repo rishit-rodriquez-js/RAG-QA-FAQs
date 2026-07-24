@@ -1,0 +1,20 @@
+# Environment variables (API Keys)
+.env
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Vector Store local persistence
+chroma_db/
+.chroma/
+
+# IDE / Editor settings
+.vscode/
+.idea/
